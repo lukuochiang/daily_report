@@ -1,38 +1,38 @@
 {
   "TechCrunch": {
-    "ok": 12,
+    "ok": 13,
     "failed": 0,
     "skipped": 0
   },
   "The Verge": {
-    "ok": 12,
+    "ok": 13,
     "failed": 0,
     "skipped": 0
   },
   "Ars Technica": {
-    "ok": 12,
+    "ok": 13,
     "failed": 0,
     "skipped": 0
   },
   "WIRED": {
-    "ok": 12,
+    "ok": 13,
     "failed": 0,
     "skipped": 0
   },
   "InfoQ 中文": {
-    "ok": 12,
+    "ok": 13,
     "failed": 0,
     "skipped": 0
   },
   "Hacker News (Top Stories)": {
-    "ok": 12,
+    "ok": 13,
     "failed": 0,
     "skipped": 0
   },
   "GitHub (Search-based Trending Proxy)": {
-    "ok": 12,
+    "ok": 13,
     "failed": 0,
     "skipped": 0
   },
-  "_updated_at": "2026-12-01T11:07:54Z"
+  "_updated_at": "2026-12-02T17:46:25Z"
 }
