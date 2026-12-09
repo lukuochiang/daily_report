@@ -1,6 +1,6 @@
 {
-  "last_run_at": "2026-12-08T07:50:38Z",
-  "date": "2026-12-08",
+  "last_run_at": "2026-12-09T07:03:25Z",
+  "date": "2026-12-09",
   "status": "success",
   "article_count": 25,
   "ai_status": "disabled",
@@ -11,7 +11,7 @@
       "count": 20,
       "error": "",
       "success_rate": 1.0,
-      "total_runs": 19
+      "total_runs": 20
     },
     {
       "name": "The Verge",
@@ -19,7 +19,7 @@
       "count": 10,
       "error": "",
       "success_rate": 1.0,
-      "total_runs": 19
+      "total_runs": 20
     },
     {
       "name": "Ars Technica",
@@ -27,7 +27,7 @@
       "count": 20,
       "error": "",
       "success_rate": 1.0,
-      "total_runs": 19
+      "total_runs": 20
     },
     {
       "name": "WIRED",
@@ -35,7 +35,7 @@
       "count": 40,
       "error": "",
       "success_rate": 1.0,
-      "total_runs": 19
+      "total_runs": 20
     },
     {
       "name": "InfoQ 中文",
@@ -43,15 +43,15 @@
       "count": 20,
       "error": "",
       "success_rate": 1.0,
-      "total_runs": 19
+      "total_runs": 20
     },
     {
       "name": "Hacker News (Top Stories)",
       "status": "ok",
-      "count": 39,
+      "count": 40,
       "error": "",
       "success_rate": 1.0,
-      "total_runs": 19
+      "total_runs": 20
     },
     {
       "name": "GitHub (Search-based Trending Proxy)",
@@ -59,7 +59,7 @@
       "count": 15,
       "error": "",
       "success_rate": 1.0,
-      "total_runs": 19
+      "total_runs": 20
     }
   ],
   "error": ""
